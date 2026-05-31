@@ -54,8 +54,8 @@ Ensure you have [uv](https://github.com/astral-sh/uv) installed for optimal depe
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/All_Agents.git
-   cd All_Agents
+   git clone -b main https://github.com/S-Farhan05/Open_Ai_Agents-Sdk.git
+   cd Open_Ai_Agents-Sdk
    ```
 
 2. **Set up Environment Variables**:
@@ -90,5 +90,7 @@ This repo is designed to be studied sequentially:
 
 ---
 
-## 📄 License
-This project is for educational purposes. Refer to the OpenAI Agent SDK license for framework-specific constraints.
+## 📄 License & Contribution
+This repository is designed as an open-source technical resource for the AI Engineering community. Feel free to fork, experiment, and contribute to these implementation patterns. For professional inquiries or collaboration, please reach out via GitHub.
+
+**Master the Orchestration. Build the Future.**
